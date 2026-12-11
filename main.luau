@@ -22,7 +22,7 @@
 --  Edit ONE line: put your GitHub username/repo in GITHUB below.
 --  Nothing else needs changing.
 
-local GITHUB = "YOURNAME/YOURREPO"   -- <-- the only line you edit
+local GITHUB = "https://github.com/fighterggop-yo/betatest2" -- <-- the only line you edit
 local BRANCH = "main"
 local FILE   = "OPINTHECHAT_ALLSEAS.luau"
 
