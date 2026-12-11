@@ -1,0 +1,13 @@
+# Local preview mock and screenshots — stale, and not needed to run the hub.
+artifacts/
+
+# Build/test scratch
+*.zip
+*.log
+test-results/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
